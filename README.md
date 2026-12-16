@@ -6,7 +6,7 @@ The analysis uses galaxy–galaxy lensing to reconstruct circular-velocity profi
 
 ## Reproduce the figures and fits
 
-You need Python 3.11 and the companion measurement archive, `wlrotation-main_jcap-data.zip`, which is distributed separately. The archive contains the stacked profiles, jackknife realizations, covariance matrices, and tabulated results. For a copy, contact the corresponding author listed in the paper.
+Use Python 3.11 and download `wlrotation-main_jcap-data.zip` from the [companion data record on Zenodo](https://zenodo.org/records/25262072). The archive contains the stacked profiles, jackknife realizations, covariance matrices, and tabulated results.
 
 Start in the directory containing the data archive. Cloning the repository and extracting the archive there will put the code and `wlrotation-data/` side by side.
 
