@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+/SHA256SUMS
+/wlrotation-data/
+/wlrotation-output/
+/measurement-work/
+/survey-inputs/
