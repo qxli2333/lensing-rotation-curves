@@ -11,9 +11,9 @@ You need Python 3.11 and the companion measurement archive, `wlrotation-main_jca
 Start in the directory containing the data archive. Cloning the repository and extracting the archive there will put the code and `wlrotation-data/` side by side.
 
 ```sh
-git clone https://github.com/qxli2333/wlrotation-jcap.git
+git clone https://github.com/qxli2333/lensing-rotation-curves.git
 unzip wlrotation-main_jcap-data.zip
-cd wlrotation-jcap
+cd lensing-rotation-curves
 python3.11 -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements.txt
